@@ -2,7 +2,9 @@
 
 Reinforcement learning agents that learn to be taxi drivers: find the passenger, pick them up, and drop them off at the right destination in as few steps as possible. Both algorithms are implemented **from scratch** in Python (NumPy) and compared on the Gymnasium Taxi environment.
 
-![Learning curves](qlearning_vs_sarsa.png)
+<img width="638" height="402" alt="Screenshot 2026-12-01 at 1 01 24 PM" src="https://github.com/user-attachments/assets/aa8e3487-cde3-448d-a98a-a5ac015d3d36" />
+
+
 
 ## Overview
 
@@ -76,6 +78,9 @@ python "main (1).py"
 ```
 
 The Taxi environment has a GUI, so the interaction loop and the learned policy open a window when run.
+
+<img width="541" height="487" alt="Screenshot 2026-12-11 at 5 19 24 PM" src="https://github.com/user-attachments/assets/087f5206-feab-445b-a399-b986e4c41eaf" />
+
 
 ### Compare both agents
 
