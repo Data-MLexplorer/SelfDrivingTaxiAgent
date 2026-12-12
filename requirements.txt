@@ -1,0 +1,3 @@
+pip install gymnasium
+python -m pip install "gymnasium[toy-text]"
+python version: 3.11.6
